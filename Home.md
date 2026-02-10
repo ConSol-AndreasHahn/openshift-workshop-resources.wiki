@@ -4,7 +4,7 @@ OpenShift Workshop
 * https://console-openshift-console.apps.cluster-rsv2n.dynamic.redhatworkshops.io/
 
 **OpenShift API**:
-*https://api.cluster-rsv2n.dynamic.redhatworkshops.io:6443/
+* https://api.cluster-rsv2n.dynamic.redhatworkshops.io:6443/
 
 * CURL für Aufgabe 7 (Health Checks): curl -X POST https://$ROUTE/api/health -H "Content-Type: application/json" -d '{"healthy": false}'
 
