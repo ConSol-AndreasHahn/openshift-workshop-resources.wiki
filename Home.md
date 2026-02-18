@@ -10,7 +10,5 @@ OpenShift Workshop
 
 * Erstellung der ConfigMap für Aufgabe 13 (helm chart): oc create configmap static-site --from-literal=index.html='\<html>\<body>\<p>Hello world!\</p>\</body>\</html>'
 
-* Problemlösung sollte die OpenShift Route der Workshop-App nicht gehen: \
-Verwendung von port-forwarding: oc port-forward svc/workshop-app 8080:80
 
  
