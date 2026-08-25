@@ -1,14 +1,8 @@
 OpenShift Workshop 
 
 **OpenShift Console**: 
-* https://console-openshift-console.apps.cluster-dhljm.dynamic.redhatworkshops.io/
+* https://console-openshift-console.apps.cluster-67nhh.dynamic.redhatworkshops.io/
 
-**OpenShift API**:
-* https://api.cluster-dhljm.dynamic.redhatworkshops.io:6443/
-
-* CURL für Aufgabe 7 (Health Checks): curl -X POST https://$ROUTE/api/health -H "Content-Type: application/json" -d '{"healthy": false}'
-
-* Erstellung der ConfigMap für Aufgabe 13 (helm chart): oc create configmap static-site --from-literal=index.html='\<html>\<body>\<p>Hello world!\</p>\</body>\</html>'
 
 
  
